@@ -1,0 +1,61 @@
+:root {
+  --mango-yellow: #FFCE45;
+  --mango-orange: #FF9F1C;
+  --mango-light: #FFF7D1;
+  --mango-brown: #C86B00;
+}
+
+.btn-primary {
+  background-color: var(--mango-orange) !important;
+  border-color: var(--mango-orange) !important;
+  color: white !important;
+  font-weight: 600;
+}
+
+.btn-primary:hover {
+  background-color: var(--mango-yellow) !important;
+  border-color: var(--mango-yellow) !important;
+  color: var(--mango-brown) !important;
+}
+
+.bg-primary {
+  background-color: var(--mango-orange) !important;
+}
+
+.text-primary {
+  color: var(--mango-orange) !important;
+  font-weight: 700;
+}
+
+body {
+  background: linear-gradient(to bottom, #FFF7D1, #FFE08C);
+  min-height: 100vh;
+  font-family: "Poppins", sans-serif !important;
+}
+
+.card {
+  border-radius: 20px !important;
+  border: none !important;
+  box-shadow: 0 6px 12px rgba(255, 159, 28, 0.15);
+}
+
+.mango-card {
+  background: var(--mango-light);
+  border: 3px solid var(--mango-yellow);
+  border-radius: 25px;
+  padding: 20px;
+  box-shadow: 0 8px 15px rgba(255, 159, 28, 0.25);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.mango-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 20px rgba(255, 159, 28, 0.4);
+}
+
+.mango-img {
+  width: 120px;
+  height: 120px;
+  object-fit: contain;
+  margin-bottom: 15px;
+}
