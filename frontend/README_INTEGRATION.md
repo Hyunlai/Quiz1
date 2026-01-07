@@ -1,4 +1,4 @@
-# Mr. Mango Frontend — Integration Summary
+# Mr. Mango Frontend Integration
 
 This project now uses a Django API instead of sample data. The app loads products and details from the backend, and images for newly created products are served from the uploads directory. The cart, ratings, and simple admin tools for adding and deleting products are available.
 

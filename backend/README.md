@@ -4,6 +4,7 @@ This backend is a Django REST API that serves product data to the React frontend
 
 Create and activate a virtual environment, install requirements, configure the environment file, run migrations, populate sample data, and start the server.
 
+Set up
 ```powershell
 cd backend
 py -m venv venv
